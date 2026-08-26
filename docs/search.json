@@ -1,0 +1,9 @@
+[
+  {
+    "objectID": "Homework1_part3.html",
+    "href": "Homework1_part3.html",
+    "title": "3.1 Answering Questions",
+    "section": "",
+    "text": "3.1 Answering Questions\n\nI think being a data scientist is about using data to answer questions, solve problems, and help people or organizations make better more informed decisions based on trends.\nData scientists and statisticians are similar because they both use data to find patterns and draw conclusions to help solve problems. Along with this they both use statistical methods to understand and interpret data correctly. However, statisticians tend to focus more on theory and inference while data scienctists focus more on programming and machine learning.\nI see myself as someone who is interested in both. I enjoy using programming and technology to work with data but I also enjoy learning the statistical reasoning behind why the results occur.\n\n\n\n3.2 Coding Intro\n\ny &lt;- density(iris$Petal.Width)\n\nThis code is creating a density estimate using the built in Iris data set and assigning the value to y.\n\nclass(y)\n\n[1] \"density\"\n\ntypeof(y)\n\n[1] \"list\"\n\nstr(y)\n\nList of 8\n $ x         : num [1:512] -0.656 -0.648 -0.64 -0.633 -0.625 ...\n $ y         : num [1:512] 0.00161 0.00178 0.00197 0.00217 0.00239 ...\n $ bw        : num 0.252\n $ n         : int 150\n $ old.coords: logi FALSE\n $ call      : language density.default(x = iris$Petal.Width)\n $ data.name : chr \"iris$Petal.Width\"\n $ has.na    : logi FALSE\n - attr(*, \"class\")= chr \"density\"\n\n\nThis code is allowing us to figure out the class, type, and structure of the value we assigned to y\n\n\n\n\n\n\n\n\n\nThis code is setting echo to false so the R code will not show up on the final page and then creating a plot of the density stored in y."
+  }
+]
