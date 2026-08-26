@@ -1,0 +1,30 @@
+# 3.1 Answering Questions
+
+1)  I think being a data scientist is about using data to answer questions, solve problems, and help people or organizations make better more informed decisions based on trends.
+
+2)  Data scientists and statisticians are similar because they both use data to find patterns and draw conclusions to help solve problems. Along with this they both use statistical methods to understand and interpret data correctly. However, statisticians tend to focus more on theory and inference while data scienctists focus more on programming and machine learning.
+
+3)  I see myself as someone who is interested in both. I enjoy using programming and technology to work with data but I also enjoy learning the statistical reasoning behind why the results occur.
+
+# 3.2 Coding Intro
+
+```{r}
+y <- density(iris$Petal.Width)
+```
+
+This code is creating a density estimate using the built in Iris data set and assigning the value to y.
+
+```{r}
+class(y)
+typeof(y)
+str(y)
+```
+
+This code is allowing us to figure out the class, type, and structure of the value we assigned to y
+
+```{r}
+#| echo: false
+plot(y)
+```
+
+This code is setting echo to false so the R code will not show up on the final page and then creating a plot of the density stored in y.
